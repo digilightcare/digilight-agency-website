@@ -19,11 +19,26 @@ Crawl-delay: 1
 # Specific rules for better SEO
 User-agent: Googlebot
 Allow: /
-Crawl-delay: 0.5
+Disallow: /admin/
+Disallow: /seo-meta-tags.html
+Disallow: /services-old.html
+Disallow: /blog-old-backup.html
+Disallow: /debug-test.html
+Disallow: /index-clean.html
+Disallow: /test-website.html
+Disallow: /blog/blog-template.html
 
 User-agent: Bingbot
 Allow: /
 Crawl-delay: 1
+Disallow: /admin/
+Disallow: /seo-meta-tags.html
+Disallow: /services-old.html
+Disallow: /blog-old-backup.html
+Disallow: /debug-test.html
+Disallow: /index-clean.html
+Disallow: /test-website.html
+Disallow: /blog/blog-template.html
 
 # Allow important resources
 Allow: /css/

@@ -2,6 +2,25 @@
   command = "npm install && node build-blog.js"
   publish = "."
 
+# Old copies kept in the repo as backups; send visitors to the current pages (Dec 2026 sprint)
+[[redirects]]
+  from = "/index-clean.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services-old.html"
+  to = "/services.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-old-backup.html"
+  to = "/blog.html"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/blog"
   to = "/blog.html"

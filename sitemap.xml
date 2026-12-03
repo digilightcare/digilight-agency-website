@@ -7,14 +7,20 @@
     <!-- Homepage -->
     <url>
         <loc>https://digilightindia.com/</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     
+        <url>
+        <loc>https://digilightindia.com/solar-installer-website.html</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
     <url>
         <loc>https://digilightindia.com/website-demos.html</loc>
-        <lastmod>2026-11-15</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -29,27 +35,20 @@
     <!-- Main Pages -->
     <url>
         <loc>https://digilightindia.com/services.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://digilightindia.com/portfolio.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://digilightindia.com/pricing.html</loc>
-        <lastmod>2026-05-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    
-    <url>
-        <loc>https://digilightindia.com/testimonials.html</loc>
         <lastmod>2026-05-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -79,91 +78,46 @@
     <!-- Service Landing Pages -->
     <url>
         <loc>https://digilightindia.com/seo-services-india.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://digilightindia.com/google-ads-agency-india.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://digilightindia.com/social-media-marketing-india.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://digilightindia.com/website-development-company-india.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://digilightindia.com/landing-page-offer.html</loc>
-        <lastmod>2026-11-15</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     
     <url>
         <loc>https://digilightindia.com/digital-marketing-agency-india.html</loc>
-        <lastmod>2026-05-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <!-- Blog Category Pages -->
-    
-
-    <!-- Blog Posts Start -->
-    <url>
-        <loc>https://digilightindia.com/blog/ai-digital-marketing-2026.html</loc>
-        <lastmod>2026-02-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    
-    <url>
-        <loc>https://digilightindia.com/blog/seo-services-meerut.html</loc>
-        <lastmod>2026-02-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    
-    <url>
-        <loc>https://digilightindia.com/blog/social-media-marketing-strategy.html</loc>
-        <lastmod>2026-02-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    
-    <url>
-        <loc>https://digilightindia.com/blog/google-ads-lead-generation.html</loc>
-        <lastmod>2026-02-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    
-    <url>
-        <loc>https://digilightindia.com/blog/content-marketing-that-converts.html</loc>
-        <lastmod>2026-02-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    
-    <url>
-        <loc>https://digilightindia.com/blog/email-marketing-automation.html</loc>
-        <lastmod>2026-02-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <!-- Blog Posts End -->
     
     <!-- Digilight India Legal Centre -->
     <url>
@@ -242,5 +196,50 @@
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
+    
+
+    <!-- Blog Posts Start -->
+    <url>
+        <loc>https://digilightindia.com/blog/ai-digital-marketing-2026.html</loc>
+        <lastmod>2026-02-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://digilightindia.com/blog/seo-services-meerut.html</loc>
+        <lastmod>2026-02-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://digilightindia.com/blog/social-media-marketing-strategy.html</loc>
+        <lastmod>2026-02-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://digilightindia.com/blog/google-ads-lead-generation.html</loc>
+        <lastmod>2026-02-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://digilightindia.com/blog/content-marketing-that-converts.html</loc>
+        <lastmod>2026-02-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://digilightindia.com/blog/email-marketing-automation.html</loc>
+        <lastmod>2026-02-13</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <!-- Blog Posts End -->
     
 </urlset>
