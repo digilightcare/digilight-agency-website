@@ -21,6 +21,17 @@
   status = 301
   force = true
 
+# Site Engine showcase (Dec 2026): short address goes to the solar sample
+[[redirects]]
+  from = "/showcase"
+  to = "/showcase/solar/"
+  status = 302
+
+[[redirects]]
+  from = "/showcase/"
+  to = "/showcase/solar/"
+  status = 302
+
 [[redirects]]
   from = "/blog"
   to = "/blog.html"
