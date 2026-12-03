@@ -122,3 +122,28 @@ html[lang="hi"] .chips dt{font-size:13.5px}
 .enq-form{display:grid;gap:16px;background:var(--paper)}
 .done{background:#e6f5ec;border:1px solid #9fd2b5;border-radius:12px;padding:10px 12px;color:#0b4a30;font-weight:600}
 .foot-grid{display:grid;gap:10px}
+
+/* ---------- roof planner (top level) ---------- */
+.rp-sec{padding:clamp(56px,8vw,96px) 0;background:linear-gradient(180deg,#f3efe3,var(--paper))}
+.rp-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:start;margin-top:28px}
+.rp-draw{margin:0;padding:18px}
+.rp-draw svg{width:100%;height:auto;display:block;touch-action:none;user-select:none}
+.rp-obj{cursor:grab;outline:none}
+.rp-obj.drag{cursor:grabbing}
+.rp-obj:focus-visible rect,.rp-obj:focus-visible circle{stroke:var(--accent);stroke-width:4}
+.rp-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;color:var(--ink-2)}
+.rp-legend>span{display:inline-flex;align-items:center;gap:7px}
+.lg{display:inline-block;width:16px;height:12px;border-radius:2px}
+.lg-ok{background:#1d4580;box-shadow:inset 0 0 0 1px #a9c3e6}
+.lg-sh{background:rgba(209,73,91,.12);box-shadow:inset 0 0 0 1.5px #d1495b}
+.lg-dk{background:rgba(36,50,74,.3)}
+.rp-time{margin-top:12px}
+.rp-side{display:grid;gap:16px}
+.rp-in{display:grid;gap:14px}
+.rp-dims{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg-4{display:grid;grid-template-columns:repeat(4,1fr);border-radius:14px}
+.seg-4 button{border-radius:10px}
+.rp-msg{margin:12px 0 0;font-weight:600;color:var(--ink-2)}
+.rp-out .out-cta{margin-top:14px}
+@media (max-width:900px){.rp-grid{grid-template-columns:1fr}}
+@media (max-width:420px){.rp-dims{grid-template-columns:1fr}.seg-4{grid-template-columns:1fr 1fr}}

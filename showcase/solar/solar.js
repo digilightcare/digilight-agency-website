@@ -107,12 +107,13 @@
   if (st) st.addEventListener("change", function () { state.topUp = st.checked; render(); });
 
   /* voice: the visitor's personal result, spoken in Hindi */
-  function hiNum(n) { return Math.round(n).toLocaleString("en-IN"); }
+  /* every number is spoken as Hindi words and rounded the way people say it aloud */
+  var W = DL.hiWords;
   DL.resultText = function () {
     var p = DL.plan; if (!p) return "";
-    var tpl = S.voice.result[p.type === "home" ? "home" : "shop"];
-    return tpl.replace("{bill}", hiNum(p.bill)).replace("{kw}", p.kw).replace("{panels}", p.panels)
-      .replace("{save}", hiNum(Math.round(p.save / 10) * 10)).replace("{cfa}", hiNum(p.cfa)).replace("{net}", hiNum(Math.round(p.net / 1000) * 1000));
+    var v = { bill: W(p.bill), kw: W(p.kw), panels: W(p.panels), save: W(Math.round(p.save / 100) * 100),
+      cfa: W(p.cfa), net: W(Math.round(p.net / 1000) * 1000) };
+    return S.voice.result[p.type === "home" ? "home" : "shop"].replace(/\{(\w+)\}/g, function (_, k) { return v[k] != null ? v[k] : ""; });
   };
   /* lead: add the planner summary to the WhatsApp message */
   DL.leadExtra = function () {

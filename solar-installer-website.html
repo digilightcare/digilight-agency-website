@@ -257,6 +257,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  ]
 }
 </script>
+<link rel="stylesheet" href="assets/demo-stage.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -275,13 +276,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             </button>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="pricing.html">Pricing</a></li>
-                <li><a href="website-demos.html">Website Demos</a></li>
-                <li><a href="landing-page-offer.html">Landing Page Offer</a></li>
+                <li><a href="website-demos.html">Websites &amp; Prices</a></li>
                 <li><a href="solar-installer-website.html">Solar Websites</a></li>
-                <li><a href="guide.html">Free Tools</a></li>
+                <li><a href="pricing.html">Marketing Plans</a></li>
                 <li><a href="blog.html">Blog</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -357,7 +354,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="sp-head sp-center">
       <p class="sp-eyebrow">Prices</p>
       <h2>Clear, one-time website prices. Monthly care only if you want it.</h2>
-      <p>The same published prices as our <a href="landing-page-offer.html">website packages</a>. Taxes, if applicable, are extra.</p>
+      <p>The same published prices as our <a href="website-demos.html#packages">website packages</a>. Taxes, if applicable, are extra.</p>
     </div>
     <div class="sp-prices">
       <article class="sp-price">
@@ -382,6 +379,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <ul>
           <li>Everything in Basic</li>
           <li>Up to 8 sections: systems, subsidy, process, FAQ, gallery</li>
+          <li>Hindi and English switch, with a Hindi voice guide</li>
           <li>Enhanced SEO: titles, headings, image text</li>
           <li>GA4 and Search Console setup (your access)</li>
           <li>Up to 2 revision rounds, 30-day bug-fix support</li>
@@ -423,21 +421,80 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<section class="sp-sec" id="work">
-  <div class="sp-wrap">
-    <div class="sp-head">
-      <p class="sp-eyebrow">Work you can open right now</p>
-      <h2>Live demos and our own products. Click and check them yourself.</h2>
-      <p>We are a small Meerut team. We show real, working pages instead of client logos we cannot prove.</p>
+<section class="ds" id="work" aria-labelledby="dsTitle">
+  <div class="ds-wrap">
+    <div class="ds-head">
+      <p class="ds-eyebrow">Work you can try right now</p>
+      <h2 id="dsTitle">Don't read about our websites. Use one.</h2>
+      <p>This calculator is lifted straight from our solar demo. Drag it. Your customers would do the same on your website, and the result goes to you on WhatsApp.</p>
     </div>
-    <div class="sp-work">
-      <a class="sp-wcard" href="showcase/solar/" target="_blank" rel="noopener" data-track="showcase_open"><span class="sp-wtag">Demo · Solar · 3 levels</span><h3>Same website in Basic, Premium and 3D</h3><p>Switch levels live: Hindi and English, a Hindi voice guide, scroll motion, and a 3D rooftop that adds panels as you move the bill slider.</p><span class="sp-go">Open the 3 levels <span aria-hidden="true">→</span></span></a>
-      <a class="sp-wcard" href="demos/solar-installer/" target="_blank" rel="noopener"><span class="sp-wtag">Demo · Solar</span><h3>Rooftop solar installer page</h3><p>Savings calculator, subsidy guide, WhatsApp form. Built December 2026.</p><span class="sp-go">Open ↗</span></a>
-      <a class="sp-wcard" href="https://basic-ca-website.vercel.app/" target="_blank" rel="noopener"><span class="sp-wtag">Demo · CA firm</span><h3>Basic CA website</h3><p>One-page website for a chartered accountant practice, with legal pages.</p><span class="sp-go">Open ↗</span></a>
-      <a class="sp-wcard" href="https://premium-ca-site.vercel.app/" target="_blank" rel="noopener"><span class="sp-wtag">Demo · CA firm</span><h3>Premium CA website</h3><p>Richer one-page design with more sections and illustrations.</p><span class="sp-go">Open ↗</span></a>
-      <a class="sp-wcard" href="https://digilightpms.com/" target="_blank" rel="noopener"><span class="sp-wtag">Our own product</span><h3>Digilight PMS</h3><p>Hotel management software we designed and built, with its own website.</p><span class="sp-go">Open ↗</span></a>
+
+    <div class="ds-stage" data-demo-stage>
+      <div class="ds-try">
+        <span class="ds-kicker"><i aria-hidden="true"></i>Live: this is the real tool</span>
+        <h3>Move the bill. Watch the roof fill up.</h3>
+        <div>
+          <div class="ds-bill"><label for="dsBill">Monthly electricity bill</label><output data-o="bill" for="dsBill">₹3,000</output></div>
+          <input class="ds-range" id="dsBill" type="range" min="500" max="15000" step="100" value="3000">
+          <p class="ds-hint">Drag, or use the arrow keys.</p>
+        </div>
+        <div class="ds-out" aria-live="polite">
+          <div><span>Suggested system</span><b data-o="kw">3 kW</b></div>
+          <div><span>Solar panels</span><b data-o="panels">6</b></div>
+          <div><span>Estimated saving</span><b data-o="save">₹2,520/mo</b></div>
+          <div class="ds-hot"><span>Central subsidy</span><b data-o="cfa">₹78,000</b></div>
+        </div>
+        <p class="ds-note">Sample figures from the demo: ₹7 a unit, about 120 units per kW a month. PM Surya Ghar rates checked 3 Dec 2026. An estimate, not a quotation. <span data-o="more"></span></p>
+      </div>
+
+      <div class="ds-roof" aria-hidden="true">
+        <svg viewBox="0 0 560 380" role="img" focusable="false">
+          <defs>
+            <linearGradient id="dsCell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b5ea8"/><stop offset=".55" stop-color="#173a6e"/><stop offset="1" stop-color="#0f2a52"/></linearGradient>
+            <pattern id="dsGrid" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M9 0H0V9" fill="none" stroke="#9db8df" stroke-width=".6"/></pattern>
+            <radialGradient id="dsSun"><stop offset="0" stop-color="#fff5cf"/><stop offset=".45" stop-color="#ffd36b"/><stop offset="1" stop-color="#ffb21a" stop-opacity="0"/></radialGradient>
+            <linearGradient id="dsWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7cc"/><stop offset="1" stop-color="#e9d3ad"/></linearGradient>
+          </defs>
+          <g class="ds-ray"><circle cx="500" cy="48" r="70" fill="url(#dsSun)" opacity=".55"/></g>
+          <circle cx="500" cy="48" r="24" fill="#ffd36b"/>
+          <ellipse cx="280" cy="356" rx="236" ry="18" fill="#020c1a" opacity=".35"/>
+          <!-- house: front and side walls -->
+          <polygon points="84,226 424,226 424,350 84,350" fill="url(#dsWall)"/>
+          <polygon points="424,226 468,118 468,242 424,350" fill="#d8bd92"/>
+          <rect x="84" y="284" width="340" height="7" fill="#c8754b"/>
+          <g fill="#3d5a73"><rect x="112" y="244" width="44" height="30" rx="3"/><rect x="196" y="244" width="44" height="30" rx="3"/><rect x="280" y="244" width="44" height="30" rx="3"/><rect x="352" y="244" width="44" height="30" rx="3"/>
+            <rect x="112" y="304" width="44" height="30" rx="3"/><rect x="280" y="304" width="44" height="30" rx="3"/><rect x="352" y="304" width="44" height="30" rx="3"/></g>
+          <rect x="198" y="300" width="40" height="50" rx="3" fill="#8a5a3c"/>
+          <!-- roof with parapet -->
+          <polygon points="128,118 468,118 424,226 84,226" fill="#d9cdb4" stroke="#f3e6cc" stroke-width="7" stroke-linejoin="round"/>
+          <g class="ds-panels"></g>
+          <!-- stair room ("mumty") and water tank, back corners of the roof -->
+          <polygon points="124.1,152.6 181.9,152.6 181.9,106.6 124.1,106.6" fill="#f1dfbf"/>
+          <polygon points="181.9,152.6 193.8,123.4 193.8,77.4 181.9,106.6" fill="#d5ba8f"/>
+          <polygon points="124.1,106.6 181.9,106.6 193.8,77.4 136,77.4" fill="#e9dcc2"/>
+          <rect x="140" y="122" width="18" height="30.6" fill="#8a5a3c"/>
+          <rect x="410.5" y="98" width="32" height="38" fill="#1c2224"/><ellipse cx="426.5" cy="136" rx="16" ry="5.5" fill="#1c2224"/><ellipse cx="426.5" cy="98" rx="16" ry="5.5" fill="#3a4448"/>
+        </svg>
+      </div>
+
+      <nav class="ds-levels" aria-label="Open the solar demo at each level">
+        <a class="ds-level" href="showcase/solar/?tier=basic" target="_blank" rel="noopener" data-track="showcase_basic"><b>Basic <em>₹4,999</em></b><small>Clean page, this calculator, WhatsApp enquiry form.</small><span class="ds-go ds-open">Open Basic ↗</span></a>
+        <a class="ds-level" href="showcase/solar/?tier=pro" target="_blank" rel="noopener" data-track="showcase_premium"><b>Premium <em>₹9,999</em></b><small>More sections, Hindi and English with a voice guide, process and FAQ.</small><span class="ds-go ds-open">Open Premium ↗</span></a>
+        <a class="ds-level" href="showcase/solar/?tier=premium" target="_blank" rel="noopener" data-track="showcase_planner"><b>Roof planner <em data-top-price>Quoted per project</em></b><small>Visitors draw their own roof. Winter shadows checked, panel layout and a plan card to share with family.</small><span class="ds-go ds-open">Open Roof planner ↗</span></a>
+      </nav>
     </div>
-    <p class="sp-fine">Demo sites use sample business details and are clearly marked as demos.</p>
+
+    <div class="ds-grid">
+      <a class="ds-card" href="demos/solar-installer/" target="_blank" rel="noopener"><span class="ds-shot"><img src="images/demos/solar-page.webp" alt="Screenshot of the one-page solar installer demo" width="640" height="1280" loading="lazy" decoding="async"></span>
+        <span class="ds-body"><span class="ds-tag">Demo · Solar</span><h3>One-page solar website</h3><p>Savings calculator, subsidy guide and WhatsApp form on a single fast page.</p><span class="ds-go">Open ↗</span></span></a>
+      <a class="ds-card" href="https://basic-ca-website.vercel.app/" target="_blank" rel="noopener"><span class="ds-shot"><img src="images/demos/ca-basic.webp" alt="Screenshot of the Basic CA firm website demo" width="640" height="1280" loading="lazy" decoding="async"></span>
+        <span class="ds-body"><span class="ds-tag">Demo · CA firm</span><h3>Basic CA website</h3><p>A clean one-page site for a chartered accountant practice, with legal pages.</p><span class="ds-go">Open ↗</span></span></a>
+      <a class="ds-card" href="https://premium-ca-site.vercel.app/" target="_blank" rel="noopener"><span class="ds-shot"><img src="images/demos/ca-premium.webp" alt="Screenshot of the Premium CA firm website demo" width="640" height="1280" loading="lazy" decoding="async"></span>
+        <span class="ds-body"><span class="ds-tag">Demo · CA firm</span><h3>Premium CA website</h3><p>A richer design with more sections, service pathways and an enquiry panel.</p><span class="ds-go">Open ↗</span></span></a>
+      <a class="ds-card" href="https://digilightpms.com/" target="_blank" rel="noopener"><span class="ds-shot"><img src="images/demos/digilight-pms.webp" alt="Screenshot of the Digilight PMS website" width="640" height="1280" loading="lazy" decoding="async"></span>
+        <span class="ds-body"><span class="ds-tag">Our own product</span><h3>Digilight PMS</h3><p>Hotel management software we designed and built, with its own website.</p><span class="ds-go">Open ↗</span></span></a>
+    </div>
+    <p class="ds-fine">Demo sites use sample business details and are marked as demos. <a href="website-demos.html">See every demo and concept</a>.</p>
   </div>
 </section>
 
@@ -525,9 +582,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><a href="index.html">Home</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="pricing.html">Pricing</a></li>
-                        <li><a href="website-demos.html">Website Demos</a></li>
-                        <li><a href="landing-page-offer.html">Landing Page Offer</a></li>
+                        <li><a href="pricing.html">Marketing Plans</a></li>
+                        <li><a href="website-demos.html">Websites &amp; Prices</a></li>
                         <li><a href="website-terms.html">Website Terms & Conditions</a></li>
                         <li><a href="solar-installer-website.html">Solar Websites</a></li>
                         <li><a href="guide.html">Free Tools</a></li>
@@ -572,4 +628,5 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script>
 document.querySelectorAll('[data-track]').forEach(function(a){a.addEventListener('click',function(){(window.dataLayer=window.dataLayer||[]).push({event:a.getAttribute('data-track'),page:'solar-installer-website'});});});
 </script>
+<script src="assets/demo-stage.js" defer></script>
 </body></html>

@@ -6,10 +6,10 @@
 <!-- SAMPLE PAGE: "Helio Rooftop" is fictional. Keep noindex. -->
 <meta name="robots" content="noindex, follow">
 <title>Helio Rooftop (sample) | Rooftop solar planner | Digilight Site Engine</title>
-<meta name="description" content="Sample solar installer website by Digilight India in three levels: Basic, Motion and 3D. Savings planner, PM Surya Ghar subsidy, Hindi and English, WhatsApp enquiries.">
+<meta name="description" content="Sample solar installer website by Digilight India in three levels: Basic, Premium and Roof planner. Savings planner, winter-shadow roof planner, PM Surya Ghar subsidy, Hindi and English, WhatsApp enquiries.">
 <link rel="canonical" href="https://digilightindia.com/showcase/solar/">
-<meta property="og:title" content="One solar website, three levels: Basic, Motion, 3D">
-<meta property="og:description" content="Live sample by Digilight India: 3D rooftop planner, Hindi voice guide, PM Surya Ghar subsidy, WhatsApp enquiries.">
+<meta property="og:title" content="One solar website, three levels: Basic, Premium, Roof planner">
+<meta property="og:description" content="Live sample by Digilight India: roof planner with winter shadows, Hindi voice guide, PM Surya Ghar subsidy, WhatsApp enquiries.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://digilightindia.com/showcase/solar/">
 <meta name="theme-color" content="#0b3b2e">
@@ -29,7 +29,7 @@
     <nav class="dl-tiers" aria-label="Website level">
       <a data-tier-link="basic" href="?tier=basic"><span data-t="tBasic">Basic</span> <small>₹4,999</small></a>
       <a data-tier-link="pro" href="?tier=pro"><span data-t="tPro">Premium</span> <small>₹9,999</small></a>
-      <a data-tier-link="premium" href="?tier=premium"><span data-t="tPrem">3D</span> <small data-t="tPremPrice">from ₹24,999</small></a>
+      <a data-tier-link="premium" href="?tier=premium"><span data-t="tPrem">Roof planner</span> <small data-t="tPremPrice">quoted per project</small></a>
     </nav>
   </div>
 </div>
@@ -189,6 +189,65 @@
   </div>
 </section>
 
+<!-- ROOF PLANNER (top level): draw the roof, place the stair room and tank, see the winter shadows -->
+<section class="rp-sec" id="roofplan" aria-labelledby="rp-h" data-min="premium">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-t="rpEye">Roof planner</p>
+      <h2 id="rp-h" data-t="rpH" data-split>Draw your roof. We check the winter shadows.</h2>
+      <p class="lead" data-t="rpLead">In winter the sun stays low, and the stair room and water tank throw long shadows. Panels in shadow make less power. Set your roof, put them where they really are, and see what fits in the shade-free part.</p>
+    </div>
+    <div class="rp-grid">
+      <figure class="card rp-draw">
+        <svg id="rpSvg" viewBox="0 0 560 420" role="group" aria-labelledby="rp-h" aria-describedby="rpHow"></svg>
+        <figcaption class="rp-legend small">
+          <span><i class="lg lg-ok"></i><span data-t="rpLgOk">Panel, clear of shadow</span></span>
+          <span><i class="lg lg-sh"></i><span data-t="rpLgSh">Shaded in winter, left empty</span></span>
+          <span><i class="lg lg-dk"></i><span data-t="rpLgDk">Shadow at the time below</span></span>
+        </figcaption>
+        <label class="time-row rp-time"><span data-t="rpTimeLab" id="rpTimeLab">Shadow on 21 December at</span> <output class="num" id="rpClock">10:30 am</output>
+          <input class="range" id="rpTime" type="range" min="10" max="15" step="0.25" value="10.5" aria-labelledby="rpTimeLab rpClock"></label>
+      </figure>
+      <div class="rp-side">
+        <form class="card rp-in" onsubmit="return false" aria-label="Roof details">
+          <div class="field">
+            <span class="flab" id="rpPlotLab" data-t="rpPlotLab">Plot size</span>
+            <div class="seg seg-4" role="group" aria-labelledby="rpPlotLab">
+              <button type="button" data-gaj="25x18" aria-pressed="false" data-t="rpG50">50 gaj</button>
+              <button type="button" data-gaj="30x30" aria-pressed="true" data-t="rpG100">100 gaj</button>
+              <button type="button" data-gaj="30x45" aria-pressed="false" data-t="rpG150">150 gaj</button>
+              <button type="button" data-gaj="40x45" aria-pressed="false" data-t="rpG200">200 gaj</button>
+            </div>
+          </div>
+          <div class="rp-dims">
+            <div class="field"><label for="rpL" data-t="rpLLab">Roof, east to west (ft)</label><input id="rpL" type="number" inputmode="numeric" min="10" max="120" value="30"></div>
+            <div class="field"><label for="rpD" data-t="rpDLab">Roof, north to south (ft)</label><input id="rpD" type="number" inputmode="numeric" min="10" max="120" value="30"></div>
+          </div>
+          <label class="check"><input type="checkbox" id="rpMumty" checked> <span data-t="rpMumtyLab">Stair room on the roof</span></label>
+          <label class="check"><input type="checkbox" id="rpTank" checked> <span data-t="rpTankLab">Water tank on a stand</span></label>
+          <p class="hint small" data-t="rpDragHint">Drag the stair room and tank on the drawing. On a keyboard, select one and use the arrow keys.</p>
+        </form>
+        <div class="card rp-out" aria-live="polite">
+          <div class="big-row">
+            <div><span class="olab" data-t="rpFitLab">Fits clear of shadow</span><b class="num big" id="rpKw">–</b><span class="small mute" id="rpPanels"></span></div>
+            <div><span class="olab" data-t="rpNeedLab">Your bill suggests</span><b class="num big" id="rpNeed">–</b></div>
+          </div>
+          <p class="rp-msg" id="rpMsg"></p>
+          <div class="out-cta">
+            <button type="button" class="btn btn-brand" id="rpShare" data-t="rpShareBtn">Send this plan to family</button>
+            <a class="btn btn-ghost" href="#enquire" data-t="rpAsk">Ask for a roof visit</a>
+          </div>
+          <p class="small mute" id="rpShareMsg" role="status"></p>
+          <details class="how small" id="rpHow">
+            <summary data-t="rpHowSum">How we check shadows</summary>
+            <p data-t="rpHowTxt">Sun positions for Meerut on 21 December, the day with the longest shadows, every half hour from 10 am to 3 pm, the main generating hours. A panel place is left empty if a shadow from the stair room, tank or parapet (0.9 m) touches it at any of those times. Panels: 540 W, 2.28 × 1.13 m, tilted 20° on a raised frame with the lower edge 1 m above the roof, rows spaced so they do not shade each other, 0.6 m walkway along the parapet. This is a sketch for planning. The installer confirms the layout on a roof visit.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- A DAY ON YOUR ROOF: static cards in Basic, scroll story in Motion and 3D -->
 <section class="day-sec" id="day" aria-labelledby="day-h" data-min="pro">
   <div class="wrap day-grid">
@@ -325,5 +384,6 @@
 <script src="config.js"></script>
 <script src="../engine/engine.js"></script>
 <script src="solar.js"></script>
+<script src="roofplan.js"></script>
 </body>
 </html>

@@ -34,6 +34,20 @@
   DL.$ = function (s, el) { return (el || document).querySelector(s); };
   DL.$$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
   DL.inr = function (n) { return "₹" + Math.round(n).toLocaleString("en-IN"); };
+  /* Numbers for the Hindi voice, written as words. Device voices misread digits with Indian commas
+     (tested 3 Dec 2026: Google Hindi read "1,02,000" so it was heard as "2000"), so speech never gets digits. */
+  var HI = ("शून्य एक दो तीन चार पाँच छह सात आठ नौ दस ग्यारह बारह तेरह चौदह पंद्रह सोलह सत्रह अठारह उन्नीस बीस इक्कीस बाईस तेईस चौबीस पच्चीस छब्बीस " +
+    "सत्ताईस अट्ठाईस उनतीस तीस इकतीस बत्तीस तैंतीस चौंतीस पैंतीस छत्तीस सैंतीस अड़तीस उनतालीस चालीस इकतालीस बयालीस तैंतालीस चवालीस पैंतालीस छियालीस " +
+    "सैंतालीस अड़तालीस उनचास पचास इक्यावन बावन तिरपन चौवन पचपन छप्पन सत्तावन अट्ठावन उनसठ साठ इकसठ बासठ तिरसठ चौंसठ पैंसठ छियासठ सड़सठ अड़सठ " +
+    "उनहत्तर सत्तर इकहत्तर बहत्तर तिहत्तर चौहत्तर पचहत्तर छिहत्तर सतहत्तर अठहत्तर उनासी अस्सी इक्यासी बयासी तिरासी चौरासी पचासी छियासी सत्तासी " +
+    "अट्ठासी नवासी नब्बे इक्यानबे बानबे तिरानबे चौरानबे पंचानबे छियानबे सत्तानबे अट्ठानबे निन्यानबे").split(" ");
+  DL.hiWords = function (n) {
+    n = Math.round(Math.abs(n)); if (n < 100) return HI[n];
+    var out = [], units = [[10000000, "करोड़"], [100000, "लाख"], [1000, "हज़ार"], [100, "सौ"]];
+    units.forEach(function (u) { var q = Math.floor(n / u[0]); if (q) { out.push(DL.hiWords(q) + " " + u[1]); n -= q * u[0]; } });
+    if (n) out.push(HI[n]);
+    return out.join(" ");
+  };
   DL.loadScript = function (src) {
     return new Promise(function (ok, bad) {
       var s = document.createElement("script"); s.src = src; s.async = true;
@@ -128,15 +142,16 @@
         audio.src = item.clip; audio.onended = done; audio.onerror = function () { vbtnState(btn, false); current = null; };
         var p = audio.play(); if (p && p.catch) p.catch(function () { vbtnState(btn, false); current = null; });
       } else if (item.text && hiVoice) {
-        /* speak sentence by sentence: long utterances get cut off on some Android builds */
-        var parts = item.text.split(/(?<=[।!?.])\s+/).filter(Boolean), i = 0;
+        /* speak sentence by sentence: long utterances get cut off on some Android builds. A short silence after
+           each sentence stops a voice from clipping the last word or running it into the next sentence. */
+        var parts = item.text.split(/(?<=[।!?])\s+/).filter(Boolean), i = 0;
         (function say() {
           if (current !== btn) return;
           if (i >= parts.length) { done(); return; }
           var u = new SpeechSynthesisUtterance(parts[i++]);
-          u.lang = hiVoice.lang || "hi-IN"; u.rate = 0.95; u.pitch = 1;
+          u.lang = hiVoice.lang || "hi-IN"; u.rate = 0.9; u.pitch = 1;
           try { u.voice = hiVoice; } catch (e) { /* some browsers reject the object; the language code still selects a Hindi voice */ }
-          u.onend = say; u.onerror = function () { vbtnState(btn, false); current = null; };
+          u.onend = function () { setTimeout(say, 300); }; u.onerror = function () { vbtnState(btn, false); current = null; };
           synth.speak(u);
         })();
       } else { vbtnState(btn, false); current = null; }

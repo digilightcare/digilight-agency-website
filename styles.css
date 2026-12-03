@@ -5398,3 +5398,6 @@ img:hover {
         gap: 40px;
     }
 }
+
+/* Home hero orbit: the stats are words now ("2 days", "Mon–Sat"), so keep them small enough not to overlap (Dec 2026) */
+.hero-stats-right .stat-number { font-size: 30px !important; white-space: nowrap !important; line-height: 1.1 !important; }

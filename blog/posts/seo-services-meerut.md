@@ -105,7 +105,7 @@ Ongoing improvements based on performance data
 
 Don't let your competitors dominate search results. Invest in professional SEO services and watch your business grow.
 
-**Need a website first?** See our [one-page websites from ₹4,999](../landing-page-offer.html) or the [solar installer website demo](../solar-installer-website.html).
+**Need a website first?** See our [one-page websites from ₹4,999](../website-demos.html#packages) or the [solar installer website demo](../solar-installer-website.html).
 
 **Free SEO Audit Available!**
 

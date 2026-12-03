@@ -21,6 +21,19 @@
   status = 301
   force = true
 
+# One page for website packages (Dec 2026): the old offer page duplicated website-demos.html
+[[redirects]]
+  from = "/landing-page-offer.html"
+  to = "/website-demos.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/landing-page-offer"
+  to = "/website-demos.html"
+  status = 301
+  force = true
+
 # Site Engine showcase (Dec 2026): short address goes to the solar sample
 [[redirects]]
   from = "/showcase"
