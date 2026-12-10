@@ -67,8 +67,20 @@
 
 # Note: www→non-www canonicalization is handled in Netlify dashboard domain settings
 
-# Kitchen ordering platform landing page (Dec 2026). Not linked from the menu; noindex until the founder approves publishing.
+# Digilight Kitchen sales page (11 Dec 2026): /food-ordering-app. The earlier draft page /garlic-house moves there.
+[[redirects]]
+  from = "/food-ordering-app"
+  to = "/food-ordering-app.html"
+  status = 200
+
 [[redirects]]
   from = "/garlic-house"
-  to = "/garlic-house.html"
-  status = 200
+  to = "/food-ordering-app"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/garlic-house.html"
+  to = "/food-ordering-app"
+  status = 301
+  force = true
