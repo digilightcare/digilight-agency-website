@@ -66,3 +66,9 @@
   status = 200
 
 # Note: www→non-www canonicalization is handled in Netlify dashboard domain settings
+
+# Kitchen ordering platform landing page (Dec 2026). Not linked from the menu; noindex until the founder approves publishing.
+[[redirects]]
+  from = "/garlic-house"
+  to = "/garlic-house.html"
+  status = 200
