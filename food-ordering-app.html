@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="styles.css">
 <style>
 /* Mobile-first: base styles are for phones; wider screens add columns. */
-.gk{--ink:#1c1606;--ink2:#4a4330;--gold:#f6c64b;--gold2:#ffd873;--deep:#14110a;--paper:#fffaf0;--line:#efe3c4;--wa:#1f9d55;
+.gk{--ink:#1c1606;--ink2:#4a4330;--gold:#f6c64b;--gold2:#ffd873;--deep:#14110a;--paper:#fffaf0;--line:#efe3c4;--wa:#8a5f00;
   color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;background:#fff;overflow-x:clip}
 .gk *{box-sizing:border-box}
 .gk h1,.gk h2,.gk h3{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.01em;line-height:1.15;color:var(--ink);margin:0}
@@ -92,7 +92,7 @@
 .gk-final{background:var(--deep);padding:52px 0;color:#e2d8bd}
 .gk-final h2{color:#fff} .gk-final p{margin:12px 0 22px!important}
 .gk-cta-c{max-width:420px;margin-inline:auto}
-.gk-mbar{--wa:#1f9d55;--gold:#f6c64b;position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,17,10,.96);border-top:1px solid #3a321c}
+.gk-mbar{--wa:#8a5f00;--gold:#f6c64b;position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,17,10,.96);border-top:1px solid #3a321c}
 .gk-mbar a.gk-mwa,.gk-mbar a.gk-mcall{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;font:700 15px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none}
 .gk-mbar a.gk-mwa{background:var(--wa);color:#fff!important} .gk-mbar a.gk-mcall{background:var(--gold);color:#2a1d00!important}
 body{padding-bottom:76px}
@@ -139,14 +139,14 @@ body{padding-bottom:76px}
 .gk-toggle{display:flex;justify-content:center;gap:0;margin:0 auto 10px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px;width:max-content}
 .gk-toggle button{border:0;background:transparent;border-radius:999px;padding:10px 22px;min-height:44px;font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--ink2);cursor:pointer}
 .gk-toggle button[aria-pressed=true]{background:var(--gold);color:#2a1d00}
-.gk-badge{text-align:center;font-weight:800;letter-spacing:.06em;font-size:13px;color:#1f6b3a;margin:0 0 22px!important}
+.gk-badge{text-align:center;font-weight:800;letter-spacing:.06em;font-size:13px;color:#8a5f00;margin:0 0 22px!important}
 .gk-plans{display:grid;gap:16px;align-items:stretch}
 .gk-plans .gk-card{max-width:none;border:1px solid var(--line);box-shadow:none;display:flex;flex-direction:column;position:relative}
 .gk-plans .gk-card ul{flex:1}
 .gk-card-hi{border:2px solid var(--gold)!important;box-shadow:0 24px 50px -30px rgba(154,107,0,.5)!important}
 .gk-pop{position:absolute;top:-13px;left:24px;background:var(--gold);color:#2a1d00;font-weight:800;font-size:12px;border-radius:999px;padding:4px 12px}
 .gk-for{color:#6a6149;font-size:14px;margin-top:6px!important;min-height:42px}
-.gk-eff{color:#1f6b3a;font-weight:700;font-size:14px;margin-top:6px!important}
+.gk-eff{color:#8a5f00;font-weight:700;font-size:14px;margin-top:6px!important}
 [hidden]{display:none!important}
 .gk .gk-amt>span{font:700 38px/1.1 Fraunces,Georgia,serif;color:var(--ink)}
 .gk .gk-amt>span small{font:500 14px "Plus Jakarta Sans",sans-serif;color:#6a6149}
@@ -455,7 +455,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="website-demos.html">Websites &amp; Prices</a></li>
-                <li><a href="solar-installer-website.html">Solar Websites</a></li>
+                <li><a href="solar-installer-website.html">Solar Websites</a></li><li><a href="food-ordering-app.html">Food Ordering App</a></li>
                 <li><a href="pricing.html">Marketing Plans</a></li>
                 <li><a href="blog.html">Blog</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -483,7 +483,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
     <div class="gk-phones" aria-label="Two kitchens on Digilight Kitchen, each with its own brand">
       <figure class="gk-phone"><img src="images/kitchen-app/garlic-house-live-storefront.jpg" width="390" height="844" alt="The Garlic House ordering page in its gold brand, live on Digilight Kitchen" fetchpriority="high"><figcaption>A live kitchen, gold brand</figcaption></figure>
-      <figure class="gk-phone gk-phone-2"><img src="images/kitchen-app/demo-kitchen-storefront.jpg" width="780" height="1688" alt="A demo tiffin kitchen ordering page in a teal brand with its own logo" loading="lazy" decoding="async"><figcaption>Demo kitchen, teal brand</figcaption></figure>
+      <figure class="gk-phone gk-phone-2"><img src="images/kitchen-app/demo-kitchen-storefront.jpg" width="780" height="1688" alt="A demo tiffin kitchen ordering page in its own brand colours and logo" loading="lazy" decoding="async"><figcaption>Demo kitchen, teal brand</figcaption></figure>
     </div>
   </div>
 </section>
@@ -518,7 +518,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="gk-shots">
       <figure><img src="images/kitchen-app/garlic-house-live-menu.jpg" width="390" height="844" alt="Menu cards with photos, prices, discount and Add button on a live kitchen's ordering page" loading="lazy" decoding="async"><figcaption><b>Ordering page.</b> Photos, prices, offers, veg marks, delivery or pickup. No app to download.</figcaption></figure>
       <figure><img src="images/kitchen-app/signup-plan-picker.jpg" width="780" height="1688" alt="Sign-up screen with Starter, Growth and Business plans and a monthly or annual switch" loading="lazy" decoding="async"><figcaption><b>Sign up in 2 minutes.</b> Pick a plan and start the free trial. No card needed.</figcaption></figure>
-      <figure class="gk-wide"><img src="images/kitchen-app/kitchen-screen.jpg" width="800" height="606" alt="Kitchen screen with new, cooking, ready and declined order lanes" loading="lazy" decoding="async"><figcaption><b>Kitchen screen.</b> New orders ring on any phone or tablet. Accept, cook, mark ready.</figcaption></figure>
+      <figure class="gk-wide"><img src="images/kitchen-app/kitchen-screen.jpg" width="800" height="600" alt="Kitchen screen with new, cooking, ready and declined order lanes" loading="lazy" decoding="async"><figcaption><b>Kitchen screen.</b> New orders ring on any phone or tablet. Accept, cook, mark ready.</figcaption></figure>
       <figure class="gk-wide"><img src="images/kitchen-app/owner-console.jpg" width="800" height="600" alt="Owner console with sales, profit and break-even analytics and a menu of tools" loading="lazy" decoding="async"><figcaption><b>Owner console.</b> Menu, payments, stock, customers, coupons, staff and reports.</figcaption></figure>
       <figure class="gk-wide"><img src="images/kitchen-app/owner-plan-billing.jpg" width="800" height="600" alt="Plan and billing screen with monthly or annual switch and the three plans" loading="lazy" decoding="async"><figcaption><b>Plan &amp; billing.</b> See your plan, renew, upgrade or cancel yourself.</figcaption></figure>
     </div>
@@ -726,7 +726,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <li><a href="pricing.html">Marketing Plans</a></li>
                         <li><a href="website-demos.html">Websites &amp; Prices</a></li>
                         <li><a href="website-terms.html">Website Terms & Conditions</a></li>
-                        <li><a href="solar-installer-website.html">Solar Websites</a></li>
+                        <li><a href="solar-installer-website.html">Solar Websites</a></li><li><a href="food-ordering-app.html">Food Ordering App</a></li>
                         <li><a href="guide.html">Free Tools</a></li>
                         <li><a href="blog.html">Blog</a></li>
                         <li><a href="contact.html">Contact</a></li>
