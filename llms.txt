@@ -1,0 +1,48 @@
+# Digilight India
+
+> Digilight India is a website and digital marketing studio based in Meerut, Uttar Pradesh, serving businesses across India remotely. It builds business websites with published one-time prices from ₹4,999, offers monthly Google Business Profile, SEO, Google Ads and social media plans from ₹4,999 a month, and makes Digilight Kitchen, a commission-free online food ordering app for small food businesses.
+
+Prices are in Indian rupees; taxes, if applicable, are extra. Advertising spend is paid by the client directly to the ad platform.
+
+## Websites
+
+- [Website demos and prices](https://digilightindia.com/website-demos.html): live demos and one-time website packages (Basic ₹4,999, Premium ₹9,999 under the current introductory offer); target delivery 2 working days for a Basic one-page site
+- [Websites for solar installers](https://digilightindia.com/solar-installer-website.html): one-page websites for rooftop solar installers with a savings calculator and a PM Surya Ghar subsidy section; live demo
+- [Website development](https://digilightindia.com/website-development-company-india.html): business websites and landing pages; full business websites (3–5 pages) from ₹14,999
+- [Website terms](https://digilightindia.com/website-terms.html): scope, payments, revisions, hosting and support terms for website projects
+
+## Marketing services
+
+- [Services overview](https://digilightindia.com/services.html): websites, Google Business Profile care, SEO, Google Ads and social media management
+- [Monthly marketing plans](https://digilightindia.com/pricing.html): published monthly plans from ₹4,999 a month, starting with Google Maps (Google Business Profile) care
+- [SEO and local SEO](https://digilightindia.com/seo-services-india.html): page fixes, local keywords and monthly reporting
+- [Google Ads management](https://digilightindia.com/google-ads-agency-india.html): search and call ads with conversion tracking
+- [Social media management](https://digilightindia.com/social-media-marketing-india.html): posts and page management on Facebook, Instagram and LinkedIn
+- [Digital marketing](https://digilightindia.com/digital-marketing-agency-india.html): summary of all marketing services
+
+## Digilight Kitchen (food ordering app)
+
+- [Digilight Kitchen](https://digilightindia.com/food-ordering-app): each food business gets its own ordering page with its name and logo, a kitchen screen and reports; customers pay the business directly by UPI or cash; no commission on orders
+- Plans: Starter ₹199, Growth ₹499, Business ₹999 a month; paying annually costs 10 months; 14-day free trial; every plan includes every feature and plans differ by number of dishes and staff accounts
+- [Start a free trial](https://garlic-house-app.vercel.app/start): self-serve sign-up
+- [Partner terms](https://garlic-house-app.vercel.app/legal/partner-terms.html), [privacy notice](https://garlic-house-app.vercel.app/legal/privacy.html) and [refund and cancellation](https://garlic-house-app.vercel.app/legal/refund-cancellation.html) for Digilight Kitchen
+
+## Company and contact
+
+- [Contact](https://digilightindia.com/contact.html): phone +91 95488 38588; Meerut, Uttar Pradesh, India
+- [Work and live demos](https://digilightindia.com/portfolio.html): live website demos and products built by Digilight India
+- [Blog](https://digilightindia.com/blog.html): articles on websites, SEO, ads and social media
+- [Free guides and tools](https://digilightindia.com/guide.html)
+
+## Legal
+
+- [Legal centre](https://digilightindia.com/legal.html)
+- [Terms and conditions](https://digilightindia.com/terms-and-conditions.html)
+- [Privacy policy](https://digilightindia.com/privacy-policy.html)
+- [Refund and cancellation policy](https://digilightindia.com/refund-cancellation.html)
+- [Responsible AI policy](https://digilightindia.com/responsible-ai.html)
+- [Grievance and contact](https://digilightindia.com/grievance-redressal.html)
+
+## Optional
+
+- [Sitemap](https://digilightindia.com/sitemap.xml)
