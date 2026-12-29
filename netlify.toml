@@ -84,3 +84,8 @@
   to = "/food-ordering-app"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/marketplace"
+  to = "/marketplace/index.html"
+  status = 200
