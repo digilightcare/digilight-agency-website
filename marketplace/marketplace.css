@@ -129,3 +129,24 @@
  .mp .product-features li{font-size:14px}
  .mp .gallery-thumbs img{max-height:130px}
 }
+
+
+/* Production hardening: isolate the marketplace hero from global .hero rules. */
+.mp main > .hero {
+  background: radial-gradient(ellipse at 82% 28%, rgba(0,166,255,.24) 0%, transparent 34%),
+              radial-gradient(ellipse at 68% 100%, rgba(255,106,0,.18) 0%, transparent 42%),
+              linear-gradient(120deg, #07152d 0%, #102b50 52%, #081426 100%) !important;
+  background-color: #081426 !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  color: #fff !important;
+}
+.mp header .nav-links a.is-active,
+.mp header .nav-links a[aria-current="page"] {
+  color: #0056d2 !important;
+  font-weight: 800 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 8px !important;
+}
