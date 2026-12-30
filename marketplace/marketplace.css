@@ -12,9 +12,9 @@
 @media(max-width:767px){.mp .category-filters{gap:8px}.mp .category-pill{padding:9px 13px;font-size:12px}}
 
 /* Marketplace software cards — visual hierarchy matched to Website Demos */
-.mp .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:26px}
+.mp .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:22px}
 .mp .product-card{display:flex;flex-direction:column;padding:12px;overflow:hidden;min-width:0}
-.mp .product-gallery{display:grid;grid-template-columns:1fr;gap:8px;overflow:hidden}.mp .gallery-main{display:block;overflow:hidden;border-radius:10px;aspect-ratio:16/9;background:#eaf0f8}.mp .gallery-main img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.mp .gallery-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mp .gallery-thumbs img{display:block;width:100%;height:92px;object-fit:cover;border-radius:8px;background:#eaf0f8}.mp .gallery-thumbs img:first-child{object-position:25% 50%}.mp .gallery-thumbs img:last-child{object-position:75% 50%}
+.mp .product-gallery{display:grid;grid-template-columns:1fr;gap:8px;overflow:hidden}.mp .gallery-main{display:block;overflow:hidden;border-radius:10px;aspect-ratio:16/9;background:#f4f6fa}.mp .gallery-main img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;image-rendering:auto}.mp .gallery-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mp .gallery-thumbs img{display:block;width:100%;height:92px;object-fit:contain;object-position:center;border-radius:8px;background:#f4f6fa;image-rendering:auto}.mp .gallery-thumbs img:first-child{object-position:25% 50%}.mp .gallery-thumbs img:last-child{object-position:75% 50%}
 .mp .product-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,20,42,.04) 35%,rgba(4,20,42,.62));z-index:0}
 .mp .product-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 
@@ -32,7 +32,7 @@
 .mp .product-actions .product-primary{background:#ff6a00;box-shadow:none}
 .mp .product-actions .product-primary:hover{background:#e85e00}
 .mp .product-actions .product-outline{background:#fff;color:#0056d2!important;border:1px solid #0056d2;box-shadow:none}
-@media(max-width:900px){.mp .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:768px) and (max-width:1100px){.mp .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.mp .product-card{padding:10px}.mp .gallery-thumbs img{height:68px}.mp .product-card h3{font-size:20px}.mp .product-card p{font-size:14px;min-height:0}.mp .product-features{font-size:13px}}
 @media(max-width:600px){.mp .product-grid{grid-template-columns:1fr}.mp .product-card p{min-height:0}.mp .product-visual{aspect-ratio:16/8.5}}
 
 /* Readability and reliable product artwork — final overrides */
@@ -75,4 +75,27 @@
 @media(max-width:360px){
  .mp .category-filters{grid-template-columns:1fr}
  .mp .product-card h3{font-size:21px}
+}
+
+/* Marketplace feature bullets and three-column responsive product layout */
+.mp .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.mp .product-features{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:7px}
+.mp .product-features li{position:relative;padding-left:21px;margin:0;color:#334b64;font:500 13px/1.5 'Plus Jakarta Sans',sans-serif}
+.mp .product-features li::before{content:"✓";position:absolute;left:0;top:0;color:#087b4c;font:800 14px/1.5 'Plus Jakarta Sans',sans-serif}
+.mp .gallery-main img,.mp .gallery-thumbs img{filter:none;transform:none}
+.mp .gallery-main img{object-fit:contain}
+.mp .gallery-thumbs img{object-fit:contain}
+@media(min-width:768px) and (max-width:1100px){
+ .mp .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .mp .product-card{padding:10px}
+ .mp .gallery-thumbs img{height:68px}
+ .mp .product-card h3{font-size:20px}
+ .mp .product-card p{font-size:14px;min-height:0}
+ .mp .product-features li{font-size:12px}
+ .mp .product-actions .btn{font-size:12px;padding:10px}
+}
+@media(max-width:767px){
+ .mp .product-grid{grid-template-columns:1fr;gap:18px}
+ .mp .product-features li{font-size:14px}
+ .mp .gallery-thumbs img{height:84px}
 }
