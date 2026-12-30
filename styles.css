@@ -5401,29 +5401,3 @@ img:hover {
 
 /* Home hero orbit: the stats are words now ("2 days", "Mon–Sat"), so keep them small enough not to overlap (Dec 2026) */
 .hero-stats-right .stat-number { font-size: 30px !important; white-space: nowrap !important; line-height: 1.1 !important; }
-
-/* Homepage marketing hero: restore photographic brand hero instead of flat black */
-.hero{
-    background-image:linear-gradient(90deg,rgba(5,18,38,.84) 0%,rgba(5,18,38,.64) 52%,rgba(5,18,38,.40) 100%),url('/images/hero-1.jpg') !important;
-    background-color:#0b3158 !important;
-    background-size:cover !important;
-    background-position:center center !important;
-    background-repeat:no-repeat !important;
-    background-attachment:scroll !important;
-}
-.hero-background{
-    background:transparent !important;
-}
-.hero-gradient{
-    opacity:.32 !important;
-}
-.hero-particles{
-    opacity:.38 !important;
-}
-@media(max-width:767px){
-    .hero{
-        background-image:linear-gradient(180deg,rgba(5,18,38,.80),rgba(5,18,38,.70)),url('/images/hero-1.jpg') !important;
-        background-position:center center !important;
-        background-attachment:scroll !important;
-    }
-}
