@@ -9,6 +9,8 @@ Allow: /website-terms.html
 Allow: /landing-page-offer
 Allow: /landing-page-offer.html
 Allow: /website-development-company-india.html
+Allow: /marketplace/
+Allow: /marketplace/software/
 
 # Sitemap
 Sitemap: https://digilightindia.com/sitemap.xml
@@ -19,6 +21,7 @@ Crawl-delay: 1
 # Specific rules for better SEO
 User-agent: Googlebot
 Allow: /
+Allow: /marketplace/
 Disallow: /admin/
 Disallow: /seo-meta-tags.html
 Disallow: /services-old.html
@@ -30,6 +33,7 @@ Disallow: /blog/blog-template.html
 
 User-agent: Bingbot
 Allow: /
+Allow: /marketplace/
 Crawl-delay: 1
 Disallow: /admin/
 Disallow: /seo-meta-tags.html

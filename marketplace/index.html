@@ -45,7 +45,7 @@
   <div class="product-actions"><a class="btn product-primary" href="https://headhop.pages.dev/" target="_blank" rel="noopener">View live demo ↗</a><a class="btn product-outline" href="/marketplace/software/headhop/">Product details</a></div></div>
 </article>
 <article class="card product-card" data-categories="software-apps">
-  <div class="product-gallery" aria-label="Digilight Kitchen screenshots"><a class="gallery-main" href="/marketplace/software/kitchen/" aria-label="Open Digilight Kitchen"><img src="/images/kitchen-app/garlic-house-live-storefront.jpg" alt="Digilight Kitchen customer storefront and food ordering experience" width="1440" height="810" loading="eager" decoding="async"></a><div class="gallery-thumbs"><img src="/images/kitchen-app/garlic-house-live-menu.jpg" alt="Digilight Kitchen menu and dish catalogue" width="1440" height="810" loading="lazy" decoding="async"><img src="/images/kitchen-app/owner-console.jpg" alt="Digilight Kitchen owner console and operations" width="1440" height="810" loading="lazy" decoding="async"></div></div>
+  <div class="product-gallery" aria-label="Digilight Kitchen screenshots"><a class="gallery-main" href="/marketplace/software/kitchen/" aria-label="Open Digilight Kitchen"><img src="/images/kitchen-app/demo-kitchen-storefront.jpg" alt="Sharma Ji Ki Rasoi customer storefront and food ordering experience" width="760" height="1400" loading="eager" decoding="async"></a><div class="gallery-thumbs"><img src="/images/kitchen-app/kitchen-screen.jpg" alt="Digilight Kitchen live kitchen order screen" width="1440" height="810" loading="lazy" decoding="async"><img src="/images/kitchen-app/owner-console.jpg" alt="Digilight Kitchen owner console and business operations" width="1440" height="810" loading="lazy" decoding="async"></div></div>
   <div class="product-card-body"><div class="card-meta"><span class="product-tag">LIVE DEMO</span><span class="product-kind">Food business platform</span></div>
   <h3>Digilight Kitchen</h3><p>Connect customer ordering with kitchen operations and back-office workflows for food businesses.</p>
   <ul class="product-features" aria-label="Digilight Kitchen key features"><li>Browse a visual menu with food photography</li><li>Explore portions, dishes and menu categories</li><li>View item details, prices and offers</li><li>Build an order with delivery information</li></ul>
@@ -128,23 +128,4 @@
             </div>
         </div>
     </footer></div><a href="https://wa.me/919548838588?text=Hi%20Digilight%20India,%20I%20want%20to%20know%20about%20your%20digital%20products" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span aria-hidden="true">☏</span></a><script src="/js/script.js"></script><script>(function(){const buttons=document.querySelectorAll(".category-pill");const cards=document.querySelectorAll("#marketplace-products [data-categories]");const status=document.getElementById("marketplace-filter-status");buttons.forEach(button=>button.addEventListener("click",function(){const selected=this.dataset.filter;let visible=0;buttons.forEach(item=>{const active=item===this;item.classList.toggle("is-active",active);item.setAttribute("aria-pressed",String(active));});cards.forEach(card=>{const categories=(card.dataset.categories||"").split(/\s+/);const show=selected==="all"||categories.includes(selected);card.hidden=!show;if(show)visible++;});status.textContent=selected==="all"?"Showing all products":visible?`Showing ${visible} product${visible===1?"":"s"}`:"No products are currently listed in this category."; }));})();</script>
-<script>
-(() => {
-  const normalizePath = (value) => {
-    const path = new URL(value, window.location.origin).pathname;
-    return path === '/' ? '/' : path.replace(/\\/+$/, '') + '/';
-  };
-  const currentPath = normalizePath(window.location.href);
-  document.querySelectorAll('.mp header .nav-links a').forEach((link) => {
-    const active = normalizePath(link.href) === currentPath;
-    if (active) {
-      link.classList.add('is-active');
-      link.setAttribute('aria-current', 'page');
-    } else {
-      link.classList.remove('is-active');
-      link.removeAttribute('aria-current');
-    }
-  });
-})();
-</script>
 </body></html>

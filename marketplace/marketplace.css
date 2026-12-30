@@ -150,3 +150,20 @@
   text-decoration-thickness: 2px !important;
   text-underline-offset: 8px !important;
 }
+
+
+/* Final gallery consistency: retain the full app screens without stretching. */
+.mp .product-gallery{gap:9px}
+.mp .gallery-main{display:flex;align-items:center;justify-content:center;min-height:180px;background:#f3f6fa}
+.mp .gallery-main img{width:100%;height:100%;max-height:230px;object-fit:contain;object-position:center}
+.mp .gallery-thumbs{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.mp .gallery-thumbs img{width:100%;height:112px;object-fit:contain;object-position:center;background:#f3f6fa}
+.mp .product-actions{display:grid;grid-template-columns:1fr;gap:8px;margin-top:auto}
+.mp .product-actions .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;margin:0;text-align:center}
+.mp .product-actions .product-outline{background:#fff;color:#0056d2!important;border:1px solid #cbd9e9;box-shadow:none}
+@media(max-width:767px){
+ .mp .gallery-main{min-height:190px}
+ .mp .gallery-main img{max-height:260px}
+ .mp .gallery-thumbs img{height:120px}
+ .mp .product-actions .btn{min-height:48px;font-size:14px}
+}

@@ -43,28 +43,30 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
-    // Highlight active page in navigation
-    const currentPath = window.location.pathname;
-    const currentPage = currentPath.split('/').pop().replace('.html', '') || 'index';
-    
-    // Header navigation
-    const headerLinks = document.querySelectorAll('.nav-links a');
-    headerLinks.forEach(link => {
-        const linkPage = link.getAttribute('href').replace('.html', '').replace('/', '');
-        if (linkPage === currentPage || (currentPage === 'index' && linkPage === '')) {
+    // Canonical active navigation state. Normalize trailing slashes and
+    // resolve every link against the site origin so nested routes never mark Home.
+    const normalizePath = (value) => {
+        const path = new URL(value, window.location.origin).pathname;
+        return path.replace(/\/+$/, '') || '/';
+    };
+    const currentPath = normalizePath(window.location.href);
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.classList.remove('active', 'is-active');
+        link.removeAttribute('aria-current');
+        if (normalizePath(link.href) === currentPath) {
+            link.classList.add('active', 'is-active');
+            link.setAttribute('aria-current', 'page');
+        }
+    });
+
+    document.querySelectorAll('.footer-links a').forEach(link => {
+        link.classList.remove('active');
+        if (normalizePath(link.href) === currentPath) {
             link.classList.add('active');
         }
     });
-    
-    // Footer navigation
-    const footerLinks = document.querySelectorAll('.footer-links a');
-    footerLinks.forEach(link => {
-        const linkPage = link.getAttribute('href').replace('.html', '').replace('/', '');
-        if (linkPage === currentPage || (currentPage === 'index' && linkPage === '')) {
-            link.classList.add('active');
-        }
-    });
-    
+
     // Mobile menu toggle - Enhanced for iOS & Android
     const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
     const navLinks = document.querySelector('.nav-links');
